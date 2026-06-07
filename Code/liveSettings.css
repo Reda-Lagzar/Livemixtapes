@@ -1,0 +1,1059 @@
+body {
+  font-family: Inter, Arial;
+  margin: 0;
+  background-color: rgb(251, 252, 254);
+  padding-bottom: 200px;
+}
+
+button {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.blue-span,.update-span,.download-span,.support-email-text,.logo-icon,.profile-icon,button:hover {
+  cursor: pointer;
+}
+.hamburger-menu {
+  display: none;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background-color: rgb(251, 252, 254);
+  z-index: 100;
+  position: fixed;
+  top: -10px;
+  right: 0;
+  left: 0;
+  height: 70px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.21);
+  padding-left: 185px;
+  padding-right: 200px;
+}
+
+.logo-icon {
+  display: flex;
+  width: 200px;
+  height: 50px;
+  display: inline-block;
+  margin-right: -22px;
+}
+
+.lmt-icon {
+  height: 45px;
+}
+
+.logo-hr {
+  transform: rotate(90deg);
+  width: 40px;
+  height: 1px;
+  display: inline-block;
+  margin-bottom: 24px;
+  border: none;
+  border-bottom: 1px solid rgb(176, 176, 176);
+}
+
+.left-section {
+  display: inline-block;
+  gap: 24px;
+}
+
+.right-section {
+  display: normal;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between
+}
+
+.header-nav {
+  margin-right: 45px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  margin-right: 40px;
+}
+
+.profile-icon {
+  background-color: rgb(250, 213, 19);
+  width: 40px;
+  height: 40px;
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+.head-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209);
+  
+}
+
+h1 {
+  margin-left: 100px;
+  display: inline-block;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  margin-right: 610px;
+  margin-left: 190px;
+}
+
+.settings-container {
+  display: inline-flex;
+  align-items: center;
+  flex-direction: row;
+  margin-right: auto;
+  margin-bottom: 12px;
+  margin-top: 80px;
+}
+
+.balance-div {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+  background-color: rgb(227, 241, 255);
+  padding: 8px 10px;
+  border-radius: 4px;
+}
+.coins-icon {
+  display: inline-block;
+  height: 25px;
+}
+
+.info-icon {
+  height: 18px;
+  margin-left: 10px;
+  margin-right: 8px;
+}
+
+.info-balance-text {
+  font-size: 10px;
+  color: rgb(157, 157, 157);
+  font-weight: bold;
+}
+
+.container {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.use-my-balance {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+
+.subscription-div {
+  display: inline-flex;
+  flex-direction: column;
+  background-color: white;
+  border-style: solid;
+  border-width: 1px;
+  width: 550px;
+  height: 230px;  
+  margin-left: 190px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 0px 4px 0.3px #00000024;
+}
+
+.subscription-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.subscription-title {
+  margin-top: 24px;
+  margin-left: 24px;
+}
+
+.upgrade-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  margin-top: 24px;
+  margin-left: 250px;
+  margin-right: 5px;
+  padding: 10px 30px;
+  background-color: rgba(0, 102, 255, 0.785);
+  color: whitesmoke;
+  border-radius: 20px;
+  border: none;
+}
+
+.three-dots-button {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  border: none;
+  margin-top: 24px;
+  margin-left: 8px;
+  margin-right: 24px;
+}
+
+.three-dots-icon {
+  height: 30px;
+  width: 20px;
+}
+
+.account-info-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.pay-per-release {
+  font-size: 14px;
+  margin-top: 0;
+  margin-left: 24px;
+}
+
+.releases-text {
+  font-size: 11px;
+  margin-top: -12px;
+  margin-left: 24px;
+}
+
+.subscription-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209);
+  width: 510px;
+}
+
+.next-payment-text {
+  font-size: 13px;
+  margin-top: 0;
+  margin-left: 24px;
+  margin-bottom: 3px;
+}
+
+.blue-span {
+  color: rgb(0, 170, 255);
+}
+
+.account-div {
+  display: inline-flex;
+  flex-direction: column;
+  background-color: white;
+  border-style: solid;
+  border-width: 1px;
+  width: 550px;
+  height: 230px;  
+  margin-left: 20px;
+  margin-right: 190px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 0px 4px 0.3px #00000024;
+}
+
+.account-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.account-title {
+  margin-left: 24px;
+  margin-right: 272px;
+  margin-top: 24px;
+}
+
+.change-password-button {
+  padding: 5px 25px;
+  height: 40px;
+  margin-top: 24px;
+  border-radius: 20px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 24px;
+  margin-top: 20px;
+}
+
+.name-div {
+  display: flex;
+  flex-direction: row;
+  margin-left: 20px;
+  margin-top: 0;
+}
+
+.name-title {
+  margin-right: 330px;
+  margin-top: 20px;
+  margin-left: 4px;
+}
+
+.update-span {
+  color: rgb(0, 170, 255);
+  margin-left: 10px;
+  margin-right: 24px;
+}
+
+.name-text {
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.name-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px;
+}
+
+.username-div {
+  display: flex;
+  flex-direction: row;
+}
+
+.username-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: 310px;
+}
+
+.username-text {
+  font-size: 13px;
+  margin-top: -3px;
+}
+
+.username-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px;
+}
+
+.email-div {
+  display: flex;
+  flex-direction: row;
+}
+
+.email-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: 193px;
+}
+
+.email-text {
+  font-size: 13px;
+  margin-top: -3px;
+}
+
+.email-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px; 
+}
+
+.phone-div {
+  display: flex;
+  flex-direction: row;
+}
+
+.phone-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: 299px;
+}
+
+.phone-text {
+  font-size: 13px;
+  margin-top: -3px;
+}
+
+.copyrights-div {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-style: solid;
+  border-width: 1px;
+  width: 1125px;
+  height: 110px;
+  margin-top: 20px;
+  margin-left: 190px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 0px 4px 0.3px #00000024;
+}
+
+.copyrights-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.copyrights-title {
+  margin-left: 24px;
+  margin-top: 24px;
+  margin-right: 830px;
+}
+.copyright-center-button {
+  height: 40px;
+  margin-top: 24px;
+  margin-right: 24px;
+  padding: 5px 25px;
+  border-radius: 20px;
+  border: none;
+}
+.copyrights-text {
+  margin-left: 24px;
+  font-size: 14px;
+  margin-top: 0px;
+}
+.billing-div {
+  display: inline-flex;
+  flex-direction: column;
+  background-color: white;
+  border-style: solid;
+  border-width: 1px;
+  width: 550px;
+  height: 300px;  
+  margin-left: 190px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 0px 4px 0.3px #00000024;
+}
+.billing-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.billing-title {
+  margin-top: 24px;
+  margin-left: 24px;
+  margin-right: auto;
+}
+.edit-button {
+  height: 40px;
+  padding: 5px 40px;
+  margin-top: 24px;
+  margin-right: 24px;
+  margin-left: 250px;
+  border-radius: 20px;
+  border: none;
+}
+.artist-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.artist-title {
+  margin-left: 24px;
+  margin-right: auto;
+}
+.artist-text {
+  font-size: 13px;
+  margin-right: 24px;
+}
+.artist-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px; 
+}
+.billing-name-div {
+  display: flex;
+  flex-direction: row;
+}
+.billing-name-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: auto;
+}
+.billing-name-text {
+  margin-top: -3px;
+  font-size: 13px;
+  margin-right: 24px;
+}
+.billing-name-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px; 
+}
+.company-div {
+  display: flex;
+  flex-direction: row;
+}
+.company-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: auto;
+}
+.company-text {
+  font-size: 13px;
+  margin-top: -3px;
+  margin-right: 24px;
+}
+.company-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px; 
+}
+.address-div {
+  display: flex;
+  flex-direction: row;
+}
+.address-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: auto;
+}
+.address-text {
+  margin-top: -3px;
+  font-size: 13px;
+  margin-right: 24px;
+}
+.address-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px;
+}
+.w-9-form-div {
+  display: flex;
+  flex-direction: row;
+}
+.w-9-form-title {
+  margin-top: -3px;
+  margin-left: 24px;
+  margin-right: auto;
+}
+.w-9-form-text {
+  margin-top: -3px;
+  font-size: 13px;
+  
+}
+.download-span {
+  color: rgb(0, 170, 255);
+  margin-left: 10px;
+  margin-right: 24px;
+}
+.payment-div {
+  display: inline-flex;
+  flex-direction: column;
+  border-radius: 6px;
+  background-color: white;
+  height: 300px;
+  width: 550px;
+  margin-left: 20px;
+  margin-right: 190px;
+  margin-top: 20px;
+  box-shadow: 0px 0px 4px 0.3px #00000024;
+}
+.payment-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.payment-method-title {
+  margin-left: 24px;
+  margin-top: 24px;
+  margin-right: auto;
+}
+.method-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.method-title {
+  margin-left: 24px;
+  margin-right: auto;
+}
+.method-text {
+  font-size: 13px;
+  margin-right: 24px;
+}
+.method-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px;
+}
+.ownership-div {
+  display: flex;
+  flex-direction: row;
+}
+.ownership-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: auto;
+}
+.ownership-text {
+  font-size: 13px;
+  margin-top: -3px;
+  margin-right: 24px;
+}
+.ownership-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px;
+}
+.beneficiary-div {
+  display: flex;
+  flex-direction: row;
+}
+.beneficiary-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: auto;
+}
+.beneficiary-text {
+  font-size: 13px;
+  margin-top: -3px;
+  margin-right: 24px;
+}
+.beneficiary-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px;
+}
+.routing-code-div {
+  display: flex;
+  flex-direction: row;
+}
+.routing-code-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: auto;
+}
+.routing-code-text {
+  font-size: 13px;
+  margin-top: -3px;
+  margin-right: 24px;
+}
+.routing-code-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px;
+}
+.account-no-div {
+  display: flex;
+  flex-direction: row;
+}
+.account-no-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: auto;
+}
+.account-no-text {
+  font-size: 13px;
+  margin-top: -3px;
+  margin-right: 24px;
+}
+.account-no-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 510px;
+  margin-top: -12px;
+}
+.account-type-div {
+  display: flex;
+  flex-direction: row;
+}
+.account-type-title {
+  margin-left: 24px;
+  margin-top: -3px;
+  margin-right: auto;
+  margin-bottom: 0;
+}
+.account-type-text {
+  font-size: 13px;
+  margin-top: -3px;
+  margin-right: 24px;
+  margin-bottom: 0;
+}
+
+.support-div {
+  display: inline-flex;
+  flex-direction: column;
+  border-radius: 6px;
+  background-color: rgb(36, 30, 78);
+  height: 240px;
+  width: 550px;
+  margin-left: 190px;
+  margin-top: 20px;
+  border: none;
+}
+.support-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.support-title {
+  margin-left: 24px;
+  margin-top: 24px;
+  color: whitesmoke;
+  margin-right: auto;
+}
+.write-message-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgba(0, 170, 255, 0.6);
+  border: 2px solid rgba(0, 170, 255, 0.6);
+  background-color: rgb(36, 30, 78);
+  height: 40px;
+  padding: 10px 30px;
+  margin-top: 24px;
+  margin-right: 24px;
+  border-radius: 20px;
+}
+.support-text {
+  color: whitesmoke;
+  margin-left: 24px;
+  margin-bottom: -5px;
+  font-size: 13px;
+}
+.support-phone-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.support-phone-title {
+  color: whitesmoke;
+  margin-left: 24px;
+  margin-right: auto;
+  margin-top: 30px;
+}
+.support-phone-text {
+  color: whitesmoke;
+  margin-top: 30px;
+  font-size: 13px;
+  margin-right: 24px;
+}
+.support-hr {
+  border: none;
+  border-bottom: 1px solid rgb(209, 209, 209); 
+  width: 508px;
+  margin-top: -12px;
+  border-color: rgba(0, 170, 255, 0.3);
+}
+.support-email-div {
+  display: flex;
+  flex-direction: row;
+}
+.support-email-title {
+  color: whitesmoke;
+  margin-left: 24px;
+  margin-top: 0;
+}
+.support-email-text {
+  color: rgba(0, 170, 255, 0.6);
+  font-size: 13px;
+  margin: 0;
+  margin-left: 10px;
+
+}
+
+.hidden-info-icon {
+  display: none;
+}
+
+.pen-icon {
+  height: 18px;
+  margin-left: 10px;
+  margin-bottom: 10px;
+  display: none;
+}
+
+@media (max-width: 426px){
+  body {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    width: 377px;
+  }
+  header {
+    width: 377px;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    border-bottom: none;
+    position: fixed;
+    
+  }
+  .hamburger-menu {
+    display: flex;
+    left: 0;
+    width: 35px;
+  }
+  .right-section {
+    display: none;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+  }
+  .logo-icon {
+    margin-left: 15px;
+  }
+  .logo-hr {
+    margin-top: 25px;
+  }
+  .settings-container {
+    width: 377px;
+    display: block;
+  }
+  .settings-container h1 {
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 20px;
+    display: block;
+  }
+  .balance-div {
+    display: block !important;
+    margin-bottom: 20px;
+  }
+  .info-icon {
+    display: none;
+  }
+  .toggle-button {
+    display: none;
+  }
+  .hidden-toggle {
+    display: flex !important;
+    margin-right: 10px;
+    justify-content: right;
+  }
+  .hidden-info-icon {
+    display: flex;
+    height: 18px;
+    margin-left: 10px;
+    margin-right: 8px;
+  }
+  .subscription-div {
+    margin-left: 0;
+    width: 329px;
+    height: 195px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+  .upgrade-button {
+    margin-left: 15px !important;
+    margin: 0;
+    width: 110px;
+    height: 42px;
+    border-radius: 23px;
+  }
+  .subscription-header {
+    align-items: center;
+  }
+  .subscription-title {
+    margin: 0;
+    font-size: 25px;
+  }
+  .three-dots-button {
+    margin: 0;
+    margin-left: 10px !important;
+    height: 42px;
+    width: 42px;
+    border-radius: 21px;
+  }
+  .pay-per-release {
+    margin-left: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+    font-size: 20px;
+  }
+  .releases-text {
+    margin-left: 0;
+    margin-top: 8px;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .subscription-hr {
+    width: 325px;
+    margin-bottom: 20px;
+  }
+  .next-payment-text {
+    margin-left: 0;
+    font-size: 15px;
+  }
+  .account-div {
+    width: 329px;
+    margin-left: 0;
+    padding: 24px;
+    height: 206px;
+  }
+  .account-header {
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  .account-title {
+    margin: 0;
+    margin-right: auto;
+    align-items: center;
+    font-size: 25px;
+  }
+  .change-password-button {
+    margin: 0;
+    height: 44px;
+    border-radius: 22px;
+  }
+  .name-div {
+    margin: 0;
+    align-items: center;
+  }
+  .name-title {
+    margin-bottom: 10px !important;
+  }
+  .account-div hr {
+    width: 325px;
+  }
+  .account-div h5 {
+    margin: 0;
+  }
+  .account-div p {
+    margin-left: auto;
+    margin-bottom: 20px;
+  }
+  .name-text {
+    margin-left: auto;
+    margin-top: 0;
+    margin-top: 7px;
+  }
+  .update-span {
+    display: none;
+  }
+  .pen-icon {
+    display: flex;
+  }
+  .copyrights-div {
+    width: 329px;
+    margin-left: 0;
+    padding: 24px;
+    height: 77px;
+  }
+  .copyrights-title {
+    margin: 0;
+    margin-right: auto;
+    font-size: 22px;
+
+  }
+  .copyright-center-button {
+    margin: 0;
+  }
+  .copyrights-text {
+    margin-left: 0;
+    margin-top: 20px;
+    font-size: 14px;
+    margin-bottom: 0;
+  }
+  .billing-div {
+    width: 329px;
+    height: 225px;
+    margin-left: 0;
+    padding: 24px;
+  }
+  .billing-div hr {
+    width: 325px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+  }
+  .billing-title {
+    margin: 0;
+    margin-right: auto;
+    font-size: 21px;
+  }
+  .edit-button {
+    margin: 0;
+  }
+  .billing-div h5 {
+    margin: 0;
+    margin-right: auto;
+  }
+  .billing-div p {
+    margin-right: 0;
+  }
+  .artist-div {
+    align-items: center;
+  }
+  .name-div {
+    align-items: center;
+  }
+  .address-text {
+    margin-right: 0px !important;
+    margin-left: 30px;
+  }
+  .download-span {
+    margin-right: 0;
+  }
+  .payment-div {
+    width: 329px;
+    height: 279px;
+    padding: 24px;
+    margin-left: 0;
+    
+  }
+  .payment-header {
+    margin: 0;
+  }
+  .payment-div hr {
+    width: 325px;
+  }
+  .payment-method-title {
+    margin-left: 0;
+  }
+  .payment-div h5 {
+    margin-left: 0;
+  }
+  .payment-div p {
+    margin-right: 0;
+  }
+  .support-div {
+    margin-left: 0;
+    width: 377px;
+    height: 220px;
+  }
+  .support-header {
+    align-items: center;
+  }
+  .support-title {
+    margin-right: auto;
+  }
+  .write-message-button {
+    margin-top: 0;
+  }
+  .support-hr {
+    width: 377px;
+  }
+  .support-email-text {
+    margin-left: auto;
+    margin-right: 24px;
+  }
+}
